@@ -2,7 +2,7 @@
 
 A Power BI project that groups **18,484 customers into 11 segments** using RFM analysis (Recency, Frequency, Monetary), studies how each segment behaves, and recommends a marketing action for each one.
 
-Built as **Project 1 of the Data Analysis Internship at Syntecxhub**.
+An independent Data Analytics project focused on customer segmentation, purchasing behavior analysis, and data-driven marketing recommendations.
 
 ## Business Problem
 
@@ -173,6 +173,6 @@ The full write-up is available in [RFM_Project_Report.pdf](RFM_Project_Report.pd
 
 **Rani Rai**
 
-An independent Data Analytics project focused on customer segmentation, purchasing behavior analysis, and data-driven marketing recommendations.
+Data Analyst
 
 [LinkedIn](https://www.linkedin.com/in/rani-rai-8223363a7/)
