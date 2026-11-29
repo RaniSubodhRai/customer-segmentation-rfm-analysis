@@ -173,6 +173,6 @@ The full write-up is available in [RFM_Project_Report.pdf](RFM_Project_Report.pd
 
 **Rani Rai**
 
-Data Analysis Intern, Syntecxhub
+An independent Data Analytics project focused on customer segmentation, purchasing behavior analysis, and data-driven marketing recommendations.
 
 [LinkedIn](https://www.linkedin.com/in/rani-rai-8223363a7/)
